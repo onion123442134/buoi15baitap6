@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kiểm tra từ đối xứng</title>
+</head>
+<body>
+<script>
+    function isPalindrome(s) {
+        let len = s.length;
+        for (let i = 0; i < Math.floor(len / 2); i++) {
+            if (s[i] !== s[len - 1 - i]) {
+                return false;
+            }
+        }
+        return true;
+    }
+    let word = prompt("Nhập một từ cần kiểm tra: ");
+    if (isPalindrome(word)) {
+        alert(word + " là từ đối xứng.");
+    } else {
+        alert(word + " không phải là từ đối xứng.");
+    }
+</script>
+</body>
+</html>
